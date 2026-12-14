@@ -6,6 +6,8 @@ import numpy as np
 import subprocess
 from ultralytics import YOLO
 
+import utils.transport
+import utils.session
 VIDEO_IN  = "video_path"
 VIDEO_OUT = "output_violations.mp4"
 VEHICLE_MODEL_WEIGHTS = "yolo12l.pt"
